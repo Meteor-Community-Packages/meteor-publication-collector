@@ -10,7 +10,7 @@ Package.describe({
 });
 
 Npm.depends({
-  chai: "4.1.2",
+  chai: "4.5.0",
   sinon: "4.2.2",
 });
 
